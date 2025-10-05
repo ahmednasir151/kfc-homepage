@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox">
+    
+    <header class="kfc-header">
+        <div class="left-section">
+          <label for="sidebar-toggle" class="menu-icon">☰</label>
+          <div class="logo">
+            <img src="images/KFC-logo.png" alt="kfc logo">
+          </div>
+        </div>
+
+        <div class="middle-section">
+          <button class="kfc-btn active">DELIVERY</button>
+          <button class="kfc-btn">PICKUP</button>
+        </div>
+
+        <div class="right-section">
+          <button class="kfc-login-btn">LOGIN</button>
+        </div>
+    </header>
+
+    <div class="sidebar">
+      <div class="sidebar-content">
+        <label for="sidebar-toggle" class="close-btn">✕</label>
+        <div class="sidebar-top">
+          <a href="#" class="sidebar-item">
+            <div class="icon-box">
+              <img src="images/Location-logo.jpg" alt="location">
+            </div>
+            <span>Store Locator</span>
+          </a>
+
+          <a href="#" class="sidebar-item">
+            <div class="icon-box">
+              <img src="images/track-logo.jpg" alt="track">
+            </div>
+            <span>Track Order</span>
+          </a>
+
+          <a href="#" class="sidebar-item">
+            <div class="icon-box">
+              <img src="images/menu-logo.jpg" alt="menu">
+            </div>
+            <span>Explore Menu</span>
+          </a>
+        </div>
+
+        <hr class="sidebar-divider">
+
+        <div class="sidebar-bottom">
+          <a href="#" class="sidebar-link">About Us</a>
+          <a href="#" class="sidebar-link">Feedback</a>
+          <a href="#" class="sidebar-link">Terms & Conditions</a>
+          <a href="#" class="sidebar-link">Privacy Policy</a>
+          <a href="#" class="sidebar-link">Contact Us</a>
+          <a href="#" class="sidebar-link">Mitao Bhook</a>
+          <a href="#" class="sidebar-link">Mitao Bhook - Scholarship</a>
+          <a href="#" class="sidebar-link">Careers</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-content">
+        <div class="hero-image">
+          <img src="images/bodyimg1.jpg" alt="KFC Bucket">
+        </div>
+        <button class="kfc-reorder-btn">REORDER</button>
+    </div>
+    
+    <section class="explore-menu">
+      <h2 class="menu-title">EXPLORE MENU</h2>
+      <div class="menu-underline"></div>
+      
+      <div id="menuCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          
+          <div class="carousel-item active">
+            <div class="d-flex justify-content-center gap-4">
+              <div class="menu-card">
+                <img src="images/promotion.png" alt="Promotion">
+                <h3>Promotion</h3>
+                <div class="card-underline"></div>
+              </div>
+              <div class="menu-card">
+                <img src="images/everydayvalue.png" alt="Everyday Value">
+                <h3>Everyday Value</h3>
+                <div class="card-underline"></div>
+              </div>
+              <div class="menu-card">
+                <img src="images/alacartecombos.png" alt="Ala-Carte-&-Combos">
+                <h3>Ala-Carte-&-Combos</h3>            
+                <div class="card-underline"></div>
+              </div>
+              <div class="menu-card">
+                <img src="images/signatureboxes.png" alt="Signature-Boxes">
+                <h3>Signature-Boxes</h3>            
+                <div class="card-underline"></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="carousel-item">
+            <div class="d-flex justify-content-center gap-4">
+              <div class="menu-card">
+                <img src="images/sharing.png" alt="Sharing">
+                <h3>Sharing</h3>            
+                <div class="card-underline"></div>
+              </div>
+              <div class="menu-card">
+                <img src="images/snacksbeverages.png" alt="Sharing">
+                <h3>Snacks & Beverages</h3>            
+                <div class="card-underline"></div>
+              </div>  
+              <div class="menu-card">
+                <img src="images/midnight.png" alt="Sharing">
+                <h3>Midnight</h3>            
+                <div class="card-underline"></div>
+              </div>  
+            </div>
+          </div>      
+        </div>
+        
+        <button class="carousel-control-prev" type="button" data-bs-target="#menuCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#menuCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+
+<section class="best-sellers">
+  <h2 class="section-title">BEST SELLERS</h2>
+  <div class="title-underline"></div>
+  
+  <div class="container-fluid">
+    <div class="row g-4 justify-content-center">
+      
+      <div class="col-xl-2 col-lg-3 col-md-6">
+        <div class="product-card">
+          <div class="product-dots">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <h3 class="product-name">Krunch Burger</h3>
+          <div class="product-price">
+            <span>Rs.310</span>
+          </div>
+          <div class="product-image">
+            <img src="images/krunchburger.png" alt="Krunch Burger">
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-xl-2 col-lg-3 col-md-6">
+        <div class="product-card">
+          <div class="product-dots">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <h3 class="product-name">Krunch Combo</h3>
+          <div class="product-price">
+            <span>Rs.590</span>
+          </div>
+          <div class="product-image">
+            <img src="images/krunchcombo.png" alt="Krunch Combo">
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-xl-2 col-lg-3 col-md-6">
+        <div class="product-card">
+          <div class="product-dots">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <h3 class="product-name">Chicken & Chips</h3>
+          <div class="product-price">
+            <span>Rs.620</span>
+          </div>
+          <div class="product-image">
+            <img src="images/chicken&chips.png" alt="Chicken & Chips">
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-xl-2 col-lg-3 col-md-6">
+        <div class="product-card">
+          <div class="product-dots">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <h3 class="product-name">Hot Wings Bucket</h3>
+          <div class="product-price">
+            <span>Rs.670</span>
+          </div>
+          <div class="product-image">
+            <img src="images/hotwingsbucket.png" alt="Hot Wings Bucket">
+          </div>
+        </div>
+      </div>
+
+      <div class="col-xl-2 col-lg-3 col-md-6">
+        <div class="product-card">
+          <div class="product-dots">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <h3 class="product-name">Mighty Zinger</h3>
+          <div class="product-price">
+            <span>Rs.770</span>
+          </div>
+          <div class="product-image">
+            <img src="images/mightyzinger.png" alt="Mighty Zinger">
+          </div>
+        </div>
+      </div>      
+    </div>
+  </div>
+</section>
+
+<!-- Top Deals Section -->
+<section class="top-deals">
+  <h2 class="section-title">TOP DEALS</h2>
+  <div class="title-underline"></div>
+  
+  <div class="container-fluid">
+    <div class="row g-4">
+      
+      <div class="col-xl-3 col-lg-6 col-md-6">
+        <div class="deal-card">
+          <div class="deal-header">
+            <div class="product-dots">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="heart-icon">♥</div>
+          </div>
+          <div class="deal-image">
+            <img src="images/crispyduobox.png" alt="Crispy Duo Box">
+          </div>
+          <h3 class="deal-name">Crispy Duo Box</h3>
+          <p class="deal-description">Turn up the fun with 5 pcs Hot & Crispy Chicken + 1 Large fries + 2 Regular drinks</p>
+          <p class="deal-price">Rs 1350</p>
+          <button class="add-to-bucket-btn">+ ADD TO BUCKET</button>
+        </div>
+      </div>
+      
+      <div class="col-xl-3 col-lg-6 col-md-6">
+        <div class="deal-card">
+          <div class="deal-header">
+            <div class="product-dots">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="heart-icon">♥</div>
+          </div>
+          <div class="deal-image">
+            <img src="images/xtremeduobox.png" alt="Xtreme Duo Box">
+          </div>
+          <h3 class="deal-name">Xtreme Duo Box</h3>
+          <p class="deal-description">The irresistible combo of 2 Signature Zingers + 2 pcs Hot & Crispy Chicken + 1...</p>
+          <p class="deal-price">Rs 1560</p>
+          <button class="add-to-bucket-btn">+ ADD TO BUCKET</button>
+        </div>
+      </div>
+      
+      <div class="col-xl-3 col-lg-6 col-md-6">
+        <div class="deal-card">
+          <div class="deal-header">
+            <div class="product-dots">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="heart-icon">♥</div>
+          </div>
+          <div class="deal-image">
+            <img src="images/valuebucket.png" alt="Value Bucket">
+          </div>
+          <h3 class="deal-name">Value Bucket</h3>
+          <p class="deal-description">Enjoy 9 pcs of our Signature Crispy Fried Chicken, hand-breaded in-house. Rs. 50...</p>
+          <p class="deal-price">Rs 2050</p>
+          <button class="add-to-bucket-btn">+ ADD TO BUCKET</button>
+        </div>
+      </div>
+      
+      <div class="col-xl-3 col-lg-6 col-md-6">
+        <div class="deal-card">
+          <div class="deal-header">
+            <div class="product-dots">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="heart-icon">♥</div>
+          </div>
+          <div class="deal-image">
+            <img src="images/familyfestival3.png" alt="Family Festival 3">
+          </div>
+          <h3 class="deal-name">Family Festival 3</h3>
+          <p class="deal-description">An ultimate meal for the fam. It includes 4 Zinger burgers + 4 pieces Hot and Crispy...</p>
+          <p class="deal-price">Rs 2590</p>
+          <button class="add-to-bucket-btn">+ ADD TO BUCKET</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="promo-banners">
+  <div class="container-fluid">
+    <div class="row g-1">
+      
+      <div class="col-lg-6 col-md-6">
+        <div class="promo-card">
+          <img src="images/bodyimg2.jpg" alt="Pickup Made Easy">
+        </div>
+      </div>
+      
+      <div class="col-lg-6 col-md-6">
+        <div class="promo-card">
+          <img src="images/bodyimg3.jpg" alt="Value Bucket">
+        </div>
+      </div>
+      
+      <div class="col-lg-6 col-md-6">
+        <div class="promo-card">
+          <img src="images/bodyimg4.png" alt="KFC App">
+        </div>
+      </div>
+      
+      <div class="col-lg-6 col-md-6">
+        <div class="promo-card">
+          <img src="images/bodyimg5.png" alt="Explore Menu">
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+    
+<footer class="kfc-footer">
+  <div class="container-fluid">
+    <div class="footer-content">
+      
+      <div class="footer-left">
+        <div class="footer-column">
+          <a href="#">About Us</a>
+          <a href="#">Mitao Bhook</a>
+          <a href="#">Mitao Bhook - Scholarship</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Careers</a>
+        </div>
+        
+        <div class="footer-column">
+          <a href="#">Contact Us</a>
+          <a href="#">Store Locator</a>
+          <a href="#">Track Order</a>
+        </div>
+        
+        <div class="footer-column">
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+      
+      <div class="footer-center">
+        <img src="images/KFC-logo.png" alt="KFC Logo" class="footer-logo">
+        <div class="social-icons">
+          <a href="#" class="social-icon youtube">
+            <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube">
+          </a>
+          <a href="#" class="social-icon instagram">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+          </a>
+          <a href="#" class="social-icon facebook">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-right">
+        <a href="#" class="app-button">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Download_on_the_App_Store_Badge.svg/640px-Download_on_the_App_Store_Badge.svg.png" alt="App Store">
+        </a>
+        <a href="#" class="app-button">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/640px-Google_Play_Store_badge_EN.svg.png" alt="Google Play">
+        </a>
+      </div>
+      
+    </div>
+    
+    <div class="footer-bottom">
+      <p>2025 KFC. All rights reserved</p>
+      <p>Powered by <a href="#" class="powered-link">SimpleX Technology Solutions</a></p>
+    </div>
+  </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
